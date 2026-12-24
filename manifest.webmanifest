@@ -1,0 +1,16 @@
+{
+  "name": "Our World — Дом у озера",
+  "short_name": "Our World",
+  "description": "Тихое свидание вдвоём на озере: дом, пирс, закат и чат.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#20192d",
+  "theme_color": "#22182d",
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
